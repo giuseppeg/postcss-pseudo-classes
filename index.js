@@ -73,7 +73,7 @@ var plugin = function (options) {
               );
 
               var classPseudos = pseudos.map(function (pseudo) {
-                var pseudoToCheck = pseudo.replace(/\(.*/g, '');
+                var pseudoToCheck = pseudo.replace(/[.(#\[].*$/, '');
                 // restrictTo a subset of pseudo classes
                 if (
                   blacklist[pseudoToCheck] ||

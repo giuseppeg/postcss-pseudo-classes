@@ -21,3 +21,7 @@
 a:hover, :host {
   color: blue;
 }
+
+:host.variant .element:active {
+  color: blue;
+}
